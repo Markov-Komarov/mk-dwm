@@ -1,53 +1,28 @@
+[general]
+import = ["~/.config/alacritty/rosepine.toml"]
 
 [window]
 title = "Maarkov"
-decorations = "none"
-blur = false
-opacity = 1
-padding.x = 0
-padding.y = 0
-
-[window.dimensions]
-columns = 128
-lines = 32
+opacity = 0.8
+dimensions = { columns = 128, lines = 32 }
 
 [cursor.style]
-shape= "Beam"
+shape = "Beam"
 blinking = "Never"
 
 [colors]
-#transparent_background_colors = true
 draw_bold_text_with_bright_colors = true
 
-#[env]
-#TERM = "xterm-256color"
-
 [font]
-#glyph_offset = { x = 1, y = 0 }
 normal.family = "ShureTechMono Nerd Font Propo"
-normal.style = "Regular"
-size = 16.0
+size = 14.0
 
-[font.bold]
-family = "ShureTechMono Nerd Font Propo"
-style = "Bold"
-
-[font.italic]
-family = "ShureTechMono Nerd Font Propo"
-style = "Italic"
-
-[general]
-live_config_reload = true
-working_directory = "None"
-
-# Themes --
-import = [ 
-  # -- Themes --
-  #"~/.config/alacritty/catppuccin-macchiato.toml", 
-  "~/.config/alacritty/rosepine.toml", 
-  # "~/.config/alacritty/xcad.toml",
-  # "~/.config/alacritty/dracula.toml",
-  # "~/.config/alacritty/catppuccin-mocha.toml",
-  # "~/.config/alacritty/solarized_dark.toml",
-  # "~/.config/alacritty/solarized-osaka.toml",
+[keyboard]
+bindings = [
+  { key = "V", mods = "Control", action = "Paste" },
+  { key = "K", mods = "Control|Shift", action = "ScrollLineUp" },
+  { key = "J", mods = "Control|Shift", action = "ScrollLineDown" },
+  { key = "Up", mods = "Control|Shift", action = "IncreaseFontSize" },
+  { key = "Down", mods = "Control|Shift", action = "DecreaseFontSize" },
+  { key = "Backspace", mods = "Control|Shift", action = "ResetFontSize" },
 ]
